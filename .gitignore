@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# 実機の記録・ログ・抽出したバイナリ (個人情報や DJI の著作物を含むので公開しない)
+capture/
+shots/
+ext/
+*.txt
+*.raw
+*.h264
+*.pkl
