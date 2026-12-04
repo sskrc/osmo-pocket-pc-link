@@ -8,3 +8,15 @@ ext/
 *.raw
 *.h264
 *.pkl
+# 撮影した画像・動画は公開しない
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.gif
+*.webp
+*.heic
+*.mp4
+*.mov
+*.mkv
+*.h265
